@@ -1,0 +1,49 @@
+/* Write your CSS here */
+.app-container {
+  background-color: #000000;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.google-image {
+  width: 400px;
+}
+
+.search-container {
+  background-color: #ffffff;
+  border-radius: 12px;
+  width: 700px;
+}
+
+.google-search {
+  background-color: #ffffff;
+  margin-top: 30px;
+  display: flex;
+  flex-direction: row;
+  border-radius: 12px;
+}
+
+.search-icon {
+  width: 30px;
+  height: 30px;
+  margin-right: 5px;
+  margin-left: 5px;
+  margin-top: 10px;
+  align-self: center;
+}
+
+.search-bar {
+  height: 45px;
+  width: 95%;
+  border: 0px;
+  outline: none;
+  font-family: 'Roboto';
+  font-size: 18px;
+  border-radius: 12px;
+  margin-top: 6px;
+  margin-right: 10px;
+}
